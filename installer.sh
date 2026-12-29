@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='1.7'
-changelog='\nFix init - decoration code'
+version='1.8'
+changelog='- Translations repaired: no more crashes in some languages\n- Plugin much smaller: damaged language files removed'
 
 TMPPATH=/tmp/StalkerPortalConverter-install
 FILEPATH=/tmp/StalkerPortalConverter-main.tar.gz
