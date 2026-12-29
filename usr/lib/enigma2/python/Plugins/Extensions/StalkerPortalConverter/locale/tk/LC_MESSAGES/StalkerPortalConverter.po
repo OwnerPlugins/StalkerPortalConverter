@@ -1,19 +1,11 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-02-03 16:18+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Turkmen\n"
-"Language: tk\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-02-03 16:18+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Turkmen\nLanguage: tk\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
-msgid "- Choose the desired output format: M3U or TV bouquet\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\n"
-msgstr "- Islenýän çykyş formatyny saýlaň: M3U ýa-da telewizor buketi \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ n"
+msgid "- Choose the desired output format: M3U or TV bouquet\n"
+msgstr "- Islenýän çykyş formatyny saýlaň: M3U ýa-da telewizor buketi \\ n\n"
 
-msgid "- Open a file with server URLs or press the BLUE button to edit the host and MAC address\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\n"
-msgstr "- Serwer URL-leri bilen bir faýl açyň ýa-da öý eýesini we MAC salgysyny redaktirlemek üçin BLUE düwmesini basyň"
+msgid "- Open a file with server URLs or press the BLUE button to edit the host and MAC address\n"
+msgstr "- Serwer URL-leri bilen bir faýl açyň ýa-da öý eýesini we MAC salgysyny redaktirlemek üçin BLUE düwmesini basyň\n"
 
 msgid "- Press CONVERT to generate the playlist"
 msgstr "- Aýdym sanawyny döretmek üçin CONVERT basyň"
@@ -34,7 +26,7 @@ msgid "Active:"
 msgstr "Işjeň:"
 
 msgid "Added {} VOD items"
-msgstr "{OD VOD elementleri goşuldy"
+msgstr ""
 
 msgid "Authentication failed:"
 msgstr "Hakyky tanamak şowsuz:"
@@ -186,8 +178,8 @@ msgstr "Hasap maglumatlary ýüklenmedi"
 msgid "Failed to obtain token!"
 msgstr "Tokeni alyp bilmedi!"
 
-msgid "Failed to read portal or MAC configuration:\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\n"
-msgstr "Portal ýa-da MAC konfigurasiýasyny okap bilmedi: \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ n"
+msgid "Failed to read portal or MAC configuration:\n"
+msgstr "Portal ýa-da MAC konfigurasiýasyny okap bilmedi: \\ n\n"
 
 msgid "Failed to retrieve channel list"
 msgstr "Kanal sanawyny alyp bilmedi"
@@ -198,8 +190,8 @@ msgstr "Meýdanlar arassalandy"
 msgid "Grouping: {}"
 msgstr "Toparlamak: {}"
 
-msgid "HELP:\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\n"
-msgstr "Kömek: \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ n"
+msgid "HELP:\n"
+msgstr "Kömek: \\ n\n"
 
 msgid "Handshake failed: HTTP {}"
 msgstr "El çarpmak şowsuz: HTTP {}"
@@ -232,10 +224,10 @@ msgid "Invalid URL: {portal}"
 msgstr "Nädogry URL: {portal}"
 
 msgid "Loaded playlist: %s"
-msgstr "Playüklenen sanaw sanawy:% s"
+msgstr "Playüklenen sanaw sanawy:%s"
 
 msgid "Loaded {} valid entries from {}"
-msgstr "{} {{} Dogry ýazgylar ýüklendi"
+msgstr ""
 
 msgid "Loading account info in background..."
 msgstr "Hasap maglumatyny fonda ýüklemek ..."
@@ -274,7 +266,7 @@ msgid "No valid entries found in file"
 msgstr "Faýlda dogry ýazgy ýok"
 
 msgid "Not enough space on {}!"
-msgstr "{On-da ýeterlik ýer ýok!"
+msgstr ""
 
 msgid "Output File:"
 msgstr "Çykyş faýly:"
@@ -343,7 +335,7 @@ msgid "Show Code"
 msgstr "Kod görkez"
 
 msgid "Stalker Portal to M3U Converter v.%s"
-msgstr "M3U öwrüjisine Stalker portaly% s"
+msgstr "M3U öwrüjisine Stalker portaly%s"
 
 msgid "Starting conversion process..."
 msgstr "Öwürmek işine başlamak ..."
@@ -424,10 +416,10 @@ msgid "Web server stopped"
 msgstr "Web serwer saklandy"
 
 msgid "Web server: http://%s:%d"
-msgstr "Web serweri: http: //% s:% d"
+msgstr "Web serweri: http: //%s:%d"
 
 msgid "You are already running the latest version: %s"
-msgstr "Siz eýýäm iň soňky wersiýasyny işleýärsiňiz:% s"
+msgstr "Siz eýýäm iň soňky wersiýasyny işleýärsiňiz:%s"
 
 msgid "You are already running the latest version: {}"
 msgstr "Iň soňky wersiýasyny eýýäm işleýärsiňiz: {}"
